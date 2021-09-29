@@ -42,6 +42,33 @@ enable_dependency_tracking
 enable_maintainer_mode
 ```
 
+### ctng edits for local build
+
+```diff
+ ### NEWLIB / LIBC ###
+-CT_NEWLIB_V_2_2=y
++CT_NEWLIB_V_3_3=y
+ # set to develop src, no patches
+-CT_NEWLIB_SRC_DEVEL=y
+-CT_NEWLIB_DEVEL_VCS_git=y
+-CT_NEWLIB_DEVEL_VCS="git"
+-CT_NEWLIB_DEVEL_URL="https://github.com/someburner/newlib-xtensa.git"
+-CT_NEWLIB_DEVEL_BRANCH="xtensa-2_2_0-opensdk"
+-CT_NEWLIB_DEVEL_REVISION=""
+-CT_NEWLIB_DEVEL_SUBDIR=""
+-CT_NEWLIB_DEVEL_BOOTSTRAP=""
++CT_NEWLIB_SRC_CUSTOM=y
++CT_NEWLIB_CUSTOM_LOCATION="/opt/toolchains/tmp/newlib-xtensa"
++#CT_NEWLIB_SRC_DEVEL=y
++#CT_NEWLIB_DEVEL_VCS_git=y
++#CT_NEWLIB_DEVEL_VCS="git"
++#CT_NEWLIB_DEVEL_URL="https://github.com/someburner/newlib-xtensa.git"
++#CT_NEWLIB_DEVEL_BRANCH="xtensa-2_2_0-opensdk"
++#CT_NEWLIB_DEVEL_REVISION=""
++#CT_NEWLIB_DEVEL_SUBDIR=""
++#CT_NEWLIB_DEVEL_BOOTSTRAP=""
+```
+
 ### gotchas
 
 ```
