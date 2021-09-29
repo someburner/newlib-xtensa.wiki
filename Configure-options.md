@@ -16,6 +16,15 @@
               (and sometimes confusing) to the casual installer
 ```
 
+```
+# removed
+--enable-newlib-iconv
+--enable-newlib-elix-level
+# optimize for space
+--enable-target-optspace
+--enable-newlib-io-float
+```
+
 ### old defaults
 
 ```
