@@ -32,3 +32,16 @@ enable_newlib_supplied_syscalls
 enable_dependency_tracking
 enable_maintainer_mode
 ```
+
+### gotchas
+
+```
+# either comment this out
+newlib/libc/include/sys/types.h
+73:typedef	__uint32_t	in_addr_t;	/* base type for internet address */
+
+
+# or change lwip2 makefile to use newlib provide def
+makefiles/Makefile.defs
+-DIN_ADDR_T_DEFINED
+```
