@@ -15,3 +15,20 @@
   --enable-maintainer-mode  enable make rules and dependencies not useful
               (and sometimes confusing) to the casual installer
 ```
+
+### old defaults
+
+```
+nano +719 newlib/libc/machine/xtensa/configure
+
+enable_multilib
+enable_target_optspace
+enable_malloc_debugging
+enable_newlib_multithread
+enable_newlib_iconv
+enable_newlib_elix_level
+enable_newlib_io_float
+enable_newlib_supplied_syscalls
+enable_dependency_tracking
+enable_maintainer_mode
+```
